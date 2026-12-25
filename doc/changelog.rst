@@ -1,6 +1,14 @@
 Changelog
 =========
 
+1.4.7
+------
+-------
+
+Bug Fixes
+*********
+- Fixes the atomic weight of neon
+
 1.4.6
 ------
 -------
