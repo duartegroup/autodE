@@ -367,6 +367,7 @@ def test_atom_doc_examples():
 
     assert Atom("C").weight == Mass(12.0107, units="amu")
     assert Atom("C").weight == Atom("C").mass
+    assert Atom("Ne").weight == Mass(20.1797, units="amu")
 
     assert Atom("H").mass.to("me") == Mass(1837.3622208638453, units="m_e")
 
